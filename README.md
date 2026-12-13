@@ -17,7 +17,7 @@
 
 ## 📥 Download & Install (Android)
 
-1. Download **`releases/OutlineChroma_Horizon_v2.1.0.apk`** directly from this repository.
+1. Download the latest APK from **[GitHub Releases](https://github.com/abraaoxlucas45-hue/outlinechroma-horizon/releases/latest)** (or directly from [`releases/OutlineChroma_Horizon_v2.1.0.apk`](releases/OutlineChroma_Horizon_v2.1.0.apk), checksum in [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt)).
 2. Install the APK on your Android device (allow unknown sources if prompted).
 3. Open your launcher settings (e.g. *Niagara Settings → Look → Icon Pack*) and select **OutlineChroma Horizon**.
 
