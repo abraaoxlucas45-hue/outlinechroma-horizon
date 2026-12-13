@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M50 126 C76 144 116 144 142 126" fill="none" stroke="#E05555" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="144,126 138,112 152,118" fill="#E05555"/>
+  <text x="96" y="98" font-family="sans-serif" font-size="34" font-weight="bold" fill="#6E7075" text-anchor="middle">AWS</text>
+</svg>

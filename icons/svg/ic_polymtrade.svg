@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <polygon points="96,34 152,66 152,126 96,158 40,126 40,66" fill="none" stroke="#6E7075" stroke-width="10" stroke-linejoin="round"/>
+  <polyline points="62,118 86,94 104,108 130,74" fill="none" stroke="#E05555" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="112,74 130,74 130,92" fill="none" stroke="#E05555" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="62" cy="118" r="6" fill="#6E7075"/>
+  <circle cx="86" cy="94" r="6" fill="#E05555"/>
+  <circle cx="104" cy="108" r="6" fill="#6E7075"/>
+</svg>

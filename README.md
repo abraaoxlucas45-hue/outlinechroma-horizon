@@ -1,0 +1,53 @@
+# 🎨 OutlineChroma Horizon — Open-Source Android Icon Pack
+
+![OutlineChroma Horizon Cover](assets/cover-16x9.png)
+
+**OutlineChroma Horizon** is a clean, high-contrast **AMOLED linear icon pack** for Android featuring **210 handcrafted vector SVG icons** (`#6E7075` linear outlines + `#E05555` coral/crimson chroma accents), an exclusive AMOLED wallpaper, and a zero-Gradle Python APK build pipeline.
+
+---
+
+## ✨ Features
+
+- **210 Custom Vector Icons (`icons/svg/`):** Crisp geometric outlines with vibrant coral accents engineered for pure black AMOLED screens.
+- **Universal Launcher Support:** Compatible with **Niagara Launcher**, **Nova Launcher**, **Lawnchair**, **Smart Launcher**, **Hyperion**, and any standard `appfilter.xml` Android launcher.
+- **Included AMOLED Wallpaper:** `wallpapers/amoled_chroma_highway_1080x2400.png`.
+- **Reproducible Python Build Pipeline:** Compiles SVGs → PNGs → `aapt2` → `zipalign` → `apksigner` (`src/build_chroma_pack.py`) with zero Gradle bloat and environment-based signing.
+
+---
+
+## 📥 Download & Install (Android)
+
+1. Download **`releases/OutlineChroma_Horizon_v2.1.0.apk`** directly from this repository.
+2. Install the APK on your Android device (allow unknown sources if prompted).
+3. Open your launcher settings (e.g. *Niagara Settings → Look → Icon Pack*) and select **OutlineChroma Horizon**.
+
+---
+
+## 🛠️ Building from Source
+
+```bash
+export ANDROID_BUILD_TOOLS=/path/to/android-sdk/build-tools/34.0.0
+export ANDROID_JAR=/path/to/android-sdk/platforms/android-34/android.jar
+export KEYSTORE_PATH=/path/to/your_release.jks
+export KEYSTORE_ALIAS=your_alias
+export KEYSTORE_PASS=your_keystore_password
+
+python3 src/build_chroma_pack.py
+```
+
+---
+
+## ☕ Support the Project
+
+OutlineChroma Horizon is **100% free and open-source**. If you enjoy using these icons on your phone and want to support new icon updates, consider buying me a coffee on **Ko-fi**:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/abraaolucas)
+
+---
+
+## 📄 Dual License
+
+- **Build scripts & source code (`src/`):** Licensed under the **MIT License**.
+- **Icon artwork, SVGs & wallpapers (`icons/`, `assets/`, `wallpapers/`):** Licensed under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** — free to use, share, and remix with attribution, **non-commercial use only** (not permitted for paid redistribution on app stores without permission).
+
+See [LICENSE](LICENSE) for full details.

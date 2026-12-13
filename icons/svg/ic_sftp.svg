@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect x="42" y="38" width="108" height="34" rx="8" fill="none" stroke="#6E7075" stroke-width="8"/>
+  <circle cx="62" cy="55" r="4" fill="#6E7075"/>
+  <circle cx="76" cy="55" r="4" fill="#6E7075"/>
+  <line x1="106" y1="55" x2="134" y2="55" stroke="#6E7075" stroke-width="6" stroke-linecap="round"/>
+  <rect x="42" y="120" width="108" height="34" rx="8" fill="none" stroke="#6E7075" stroke-width="8"/>
+  <circle cx="62" cy="137" r="4" fill="#6E7075"/>
+  <circle cx="76" cy="137" r="4" fill="#6E7075"/>
+  <line x1="106" y1="137" x2="134" y2="137" stroke="#6E7075" stroke-width="6" stroke-linecap="round"/>
+  <path d="M68 80 V110 M68 80 L60 88 M68 80 L76 88" fill="none" stroke="#6E7075" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M124 110 V80 M124 110 L116 102 M124 110 L132 102" fill="none" stroke="#6E7075" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 78 C106 78 112 82 112 90 C112 106 96 114 96 114 C96 114 80 106 80 90 C80 82 86 78 96 78 Z" fill="#E05555"/>
+  <circle cx="96" cy="94" r="3" fill="#FFFFFF"/>
+</svg>

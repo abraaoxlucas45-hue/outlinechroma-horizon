@@ -1,0 +1,685 @@
+{
+  "project": "Outline Chroma Horizon (Apócrifo)",
+  "aesthetic": {
+    "viewBox": "0 0 192 192",
+    "stroke": "#6E7075",
+    "stroke_width": "8-10",
+    "linecap": "round",
+    "linejoin": "round",
+    "accent": "#E05555"
+  },
+  "mappings": [
+    {
+      "category": "Governo & Cidadania",
+      "package": "br.jus.tse.eleitoral.etitulo",
+      "app_name": "e-Título",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_etitulo",
+      "visual_concept": "Documento/título retangular dobrado com checkmark eleitoral central ou brasão geométrico simplificado"
+    },
+    {
+      "category": "Governo & Cidadania",
+      "package": "br.gov.dataprev.meuinss",
+      "app_name": "Meu INSS",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_meuinss",
+      "visual_concept": "Escudo ou mãos protetoras de previdência envolvendo sol nascente estendido"
+    },
+    {
+      "category": "Governo & Cidadania",
+      "package": "br.gov.dataprev.carteiradigital",
+      "app_name": "Carteira de Trabalho Digital",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_carteiradigital",
+      "visual_concept": "Livreto CTPS com insígnia de engrenagem/trabalho e fita marcadora em coral"
+    },
+    {
+      "category": "Governo & Cidadania",
+      "package": "br.gov.meugovbr",
+      "app_name": "Gov.br",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_meugov",
+      "visual_concept": "Letra 'g' estilizada em curva fluida contínua com acento de estrela cívica federal"
+    },
+    {
+      "category": "Governo & Cidadania",
+      "package": "com.identidadenacional",
+      "app_name": "Carteira de Identidade Nacional (CIN)",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_identidadenacional",
+      "visual_concept": "Cartão de identidade biométrica com chip inteligente, silhueta facial e código QR"
+    },
+    {
+      "category": "Governo & Cidadania",
+      "package": "br.gov.sp.educacao.saladofuturo",
+      "app_name": "Sala do Futuro SP",
+      "current_drawable": "ic_gov",
+      "new_drawable": "ic_saladofuturo",
+      "visual_concept": "Chapéu de formatura (capelo) sobreposto a tablet/livro digital aberto"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "com.recarga.recarga",
+      "app_name": "RecargaPay",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_recargapay",
+      "visual_concept": "Letra 'R' estilizada com seta circular de recarga e raio central"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "br.com.koin",
+      "app_name": "Koin",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_koin",
+      "visual_concept": "Letra 'K' moderna em contorno duplo com moeda de acento em coral"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "br.com.meutudo",
+      "app_name": "meutudo",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_meutudo",
+      "visual_concept": "Letra 'm' arredondada contínua formando um arco sorriso/coração de crédito"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "com.facio.facio_app",
+      "app_name": "Facio Salário",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_facio",
+      "visual_concept": "Letra 'F' geométrica com flecha ascendente indicando adiantamento de salário"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "com.maiscard.myapp",
+      "app_name": "Cartão Mais!",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_maiscard",
+      "visual_concept": "Silhueta de cartão de crédito sobreposta por grande sinal de soma '+' vibrante"
+    },
+    {
+      "category": "Fintech & Pagamentos",
+      "package": "io.cloudwalk.pierre",
+      "app_name": "InfinitePay / CloudWalk",
+      "current_drawable": "ic_finance",
+      "new_drawable": "ic_infinitepay",
+      "visual_concept": "Símbolo do infinito estilizado em loop contínuo de contorno com ponto focal coral"
+    },
+    {
+      "category": "Motorola & Utilitários",
+      "package": "com.motorola.help",
+      "app_name": "Moto Ajuda / Device Help",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_moto_help",
+      "visual_concept": "Silhueta de smartphone Moto com bóia salva-vidas ou ponto de interrogação '?' elegante"
+    },
+    {
+      "category": "Motorola & Utilitários",
+      "package": "com.motorola.genie",
+      "app_name": "Moto Dicas / Genie",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_moto_genie",
+      "visual_concept": "Lâmpada mágica de gênio minimalista emitindo faísca/ideia de dicas"
+    },
+    {
+      "category": "Motorola & Utilitários",
+      "package": "com.motorola.spaces",
+      "app_name": "Smart Connect / Moto Spaces",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_moto_spaces",
+      "visual_concept": "Monitor de computador e smartphone alinhados conectados por arco sem fio"
+    },
+    {
+      "category": "Motorola & Utilitários",
+      "package": "com.motorola.ccc.notification",
+      "app_name": "Notificações Motorola / Hello You",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_moto_notifications",
+      "visual_concept": "Sino de notificação clássico com batente coral e asas de morcego Moto 'M' sutis"
+    },
+    {
+      "category": "Motorola & Utilitários",
+      "package": "com.gigs.motorolaglobalconnect",
+      "app_name": "Motorola Global Connect eSIM",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_moto_connect",
+      "visual_concept": "Globo terrestre em linhas de latitude/longitude com chip eSIM em destaque"
+    },
+    {
+      "category": "Serviços Locais & Infra",
+      "package": "app.ouvidoria.ouvidoriaept",
+      "app_name": "EPT Maricá (Tarifa Zero)",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_ept_marica",
+      "visual_concept": "Ônibus urbano 'Vermelhinho' de frente com faróis redondos e megafone da ouvidoria"
+    },
+    {
+      "category": "Serviços Locais & Infra",
+      "package": "br.com.econdos.app",
+      "app_name": "eCondos",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_econdos",
+      "visual_concept": "Prédios de condomínio geométricos com chaveiro digital ou portão moderno"
+    },
+    {
+      "category": "Serviços Locais & Infra",
+      "package": "com.deway.ampla",
+      "app_name": "Ampla Telecom",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_ampla",
+      "visual_concept": "Torre de telecomunicação / antena transmissora irradiando 3 ondas de sinal"
+    },
+    {
+      "category": "Serviços Locais & Infra",
+      "package": "com.mksolutions.sacplus.elevetelecom",
+      "app_name": "Eleve Telecom",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_eleve_telecom",
+      "visual_concept": "Seta estilizada ascendente 'Eleve' cruzando cabo de fibra óptica veloz"
+    },
+    {
+      "category": "Serviços Locais & Infra",
+      "package": "org.flukeapp",
+      "app_name": "Fluke Operadora",
+      "current_drawable": "ic_tool",
+      "new_drawable": "ic_fluke",
+      "visual_concept": "SIM card digital com relâmpago de energia elétrico estilizado"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.google.android.apps.bard",
+      "app_name": "Google Gemini",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_gemini",
+      "visual_concept": "Brilho estelar característico de 4 pontas (spark) do Google Gemini em curvatura pura"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.google.android.apps.googleassistant",
+      "app_name": "Google Assistant",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_assistant",
+      "visual_concept": "Quatro círculos com tamanhos variados em constelação horizontal clássica do Assistente"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.google.android.apps.labs.language.tailwind",
+      "app_name": "NotebookLM (Tailwind)",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_notebooklm",
+      "visual_concept": "Caderno espiral aberto com faísca de inteligência artificial saltando das páginas"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.google.android.apps.labs.reuben",
+      "app_name": "Google Labs VideoFX / Reuben",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_google_labs",
+      "visual_concept": "Balão volumétrico de química de laboratório com bolhas e faíscas criativas"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.google.android.apps.labs.whisk",
+      "app_name": "Google Labs Whisk",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_google_whisk",
+      "visual_concept": "Batedor / mixer de criação com espirais dinâmicas interligadas"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.llmproxy",
+      "app_name": "LLM Proxy",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_llmproxy",
+      "visual_concept": "Servidor proxy em rack com conexões sinápticas neurais de gateway"
+    },
+    {
+      "category": "IA & Modelos de Linguagem",
+      "package": "com.vel.aifriend.android",
+      "app_name": "AI Friend / Paradot",
+      "current_drawable": "ic_ai",
+      "new_drawable": "ic_aifriend",
+      "visual_concept": "Cabeça de androide/robô com olhos amigáveis e balão com coração"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.abitdo.advance",
+      "app_name": "8BitDo Ultimate Software",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_eightbitdo",
+      "visual_concept": "Controle retro 8BitDo clássico com D-Pad em cruz, botões em losango e grips curvos"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.motorola.gamemode",
+      "app_name": "Moto Gametime",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_moto_game",
+      "visual_concept": "Gamepad moderno com velocímetro turbo integrado ou barbatana Gametime"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.redphx.betterxc",
+      "app_name": "Better xCloud",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_better_xcloud",
+      "visual_concept": "Nuvem de streaming com contorno de joystick e logo 'X' translúcido"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.nebula.release",
+      "app_name": "Nebula AR XREAL",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_nebula",
+      "visual_concept": "Óculos de realidade aumentada (smart glasses) com feixe holográfico"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.pearlabyss.pearlapp",
+      "app_name": "Pearl Abyss Black Desert",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_pearlabyss",
+      "visual_concept": "Elmo de cavaleiro estilizado com pérola mística no topo"
+    },
+    {
+      "category": "Jogos & Controles",
+      "package": "com.pryshedko.mtisland",
+      "app_name": "Monster Hunter Island",
+      "current_drawable": "ic_gamepad",
+      "new_drawable": "ic_mtisland",
+      "visual_concept": "Garra de wyvern / pegada de dragão sobre relevo de ilha montanhosa"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "bitpit.launcher",
+      "app_name": "Niagara Launcher",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_niagara",
+      "visual_concept": "Letra 'N' curvilínea icônica do Niagara Launcher com fluxo em cascata"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "org.kustom.widget",
+      "app_name": "KWGT Kustom Widget",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_kwgt",
+      "visual_concept": "Moldura de widget modular em grade 4x2 com a letra 'K' gravada"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "app.moertel.retro.iconpack.neon",
+      "app_name": "Retro Neon Icon Pack",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_retro_iconpack",
+      "visual_concept": "Grade de 4 pequenos ícones neon brilhantes com traço retro futurista"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "app.moertel.retro.wallpaper.collection",
+      "app_name": "Retro Wallpapers",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_retro_wallpaper",
+      "visual_concept": "Sol synthwave se pondo atrás de cordilheira de montanhas vetoriais"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "com.jndapp.minimal.widgets",
+      "app_name": "Minimal KWGT",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_minimal_widgets",
+      "visual_concept": "Relógio tipográfico ultra-minimalista com barra de bateria em cápsula"
+    },
+    {
+      "category": "Launcher & Customização",
+      "package": "com.nothing.icon.free",
+      "app_name": "Nothing Icon Pack",
+      "current_drawable": "ic_launcher_theme",
+      "new_drawable": "ic_nothing_icons",
+      "visual_concept": "Matriz de pontos dot-matrix circular inspirada no Nothing OS"
+    },
+    {
+      "category": "Carteira & Cripto",
+      "package": "com.wallet.crypto.trustapp",
+      "app_name": "Trust Wallet",
+      "current_drawable": "ic_wallet",
+      "new_drawable": "ic_trustwallet",
+      "visual_concept": "Escudo geométrico multifacetado característico da Trust Wallet"
+    },
+    {
+      "category": "Carteira & Cripto",
+      "package": "com.google.android.apps.walletnfcrel",
+      "app_name": "Carteira do Google",
+      "current_drawable": "ic_nfc",
+      "new_drawable": "ic_google_wallet",
+      "visual_concept": "Carteira dobrável de bolso com cartão saindo e curvas de ondas de indução"
+    },
+    {
+      "category": "Carteira & Cripto",
+      "package": "com.binance.dev",
+      "app_name": "Binance",
+      "current_drawable": "ic_crypto",
+      "new_drawable": "ic_binance",
+      "visual_concept": "Losango central cercado por 4 losangos menores interligados (logo Binance)"
+    },
+    {
+      "category": "Carteira & Cripto",
+      "package": "com.gateio.gateio",
+      "app_name": "Gate.io",
+      "current_drawable": "ic_crypto",
+      "new_drawable": "ic_gateio",
+      "visual_concept": "Círculo com portal aberto em 'G' estilizado e fechadura cripto"
+    },
+    {
+      "category": "Autenticadores & Senhas",
+      "package": "com.beemdevelopment.aegis",
+      "app_name": "Aegis Authenticator",
+      "current_drawable": "ic_authenticator",
+      "new_drawable": "ic_aegis",
+      "visual_concept": "Escudo angular grego Aegis com símbolo de temporizador 2FA giratório"
+    },
+    {
+      "category": "Autenticadores & Senhas",
+      "package": "com.azure.authenticator",
+      "app_name": "Microsoft Authenticator",
+      "current_drawable": "ic_authenticator",
+      "new_drawable": "ic_ms_authenticator",
+      "visual_concept": "Cadeado de segurança robusto com 4 pequenos quadrados Microsoft no corpo"
+    },
+    {
+      "category": "Autenticadores & Senhas",
+      "package": "proton.android.authenticator",
+      "app_name": "Proton Authenticator",
+      "current_drawable": "ic_authenticator",
+      "new_drawable": "ic_proton_auth",
+      "visual_concept": "Prisma Proton de segurança com relógio sincronizado de 30 segundos"
+    },
+    {
+      "category": "Autenticadores & Senhas",
+      "package": "proton.android.pass",
+      "app_name": "Proton Pass",
+      "current_drawable": "ic_authenticator",
+      "new_drawable": "ic_proton_pass",
+      "visual_concept": "Chave de cofre estilizada em forma de 'P' com ranhuras criptográficas"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "com.tailscale.ipn",
+      "app_name": "Tailscale",
+      "current_drawable": "ic_vpn",
+      "new_drawable": "ic_tailscale",
+      "visual_concept": "Matriz 3x3 de círculos/nós interconectados em malha WireGuard segura"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "ch.protonvpn.android",
+      "app_name": "Proton VPN",
+      "current_drawable": "ic_vpn",
+      "new_drawable": "ic_proton_vpn",
+      "visual_concept": "Triângulo/seta de túnel VPN Proton com ondas blindadas"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "br.com.vivo",
+      "app_name": "Meu Vivo",
+      "current_drawable": "ic_telecom",
+      "new_drawable": "ic_vivo",
+      "visual_concept": "Boneco antropomórfico minimalista da Vivo em curva amigável"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "br.com.vivo.vivoeasy",
+      "app_name": "Vivo Easy",
+      "current_drawable": "ic_telecom",
+      "new_drawable": "ic_vivo_easy",
+      "visual_concept": "Letra 'E' estilizada com seta de velocidade e raio Easy dinâmico"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "com.kunxxslabs.antigravityremote",
+      "app_name": "Antigravity Remote",
+      "current_drawable": "ic_remote",
+      "new_drawable": "ic_antigravity_remote",
+      "visual_concept": "Anéis orbitais giroscópicos em suspensão antigravitacional"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "com.deskangel.daremote",
+      "app_name": "DaRemote",
+      "current_drawable": "ic_remote",
+      "new_drawable": "ic_daremote",
+      "visual_concept": "Servidor em torre/rack com ponteiro analógico de telemetria de CPU"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "com.motorola.securityhub",
+      "app_name": "Moto Secure",
+      "current_drawable": "ic_security",
+      "new_drawable": "ic_moto_secure",
+      "visual_concept": "Pasta de arquivos blindada com cadeado e logo Moto 'M'"
+    },
+    {
+      "category": "Rede, VPN & Conexões",
+      "package": "com.google.android.apps.safetyhub",
+      "app_name": "Segurança Pessoal Google",
+      "current_drawable": "ic_security",
+      "new_drawable": "ic_safety_hub",
+      "visual_concept": "Escudo de proteção com cruz médica/emergência e pulso vital"
+    },
+    {
+      "category": "Produtividade & Caixa",
+      "package": "br.gov.caixa.tem",
+      "app_name": "CAIXA Tem",
+      "current_drawable": "ic_caixa",
+      "new_drawable": "ic_caixatem",
+      "visual_concept": "Balão de conversa com o 'X' estilizado característico da Caixa"
+    },
+    {
+      "category": "Produtividade & Caixa",
+      "package": "br.gov.caixa.fgts.trabalhador",
+      "app_name": "FGTS",
+      "current_drawable": "ic_caixa",
+      "new_drawable": "ic_fgts",
+      "visual_concept": "Moedas com seta ascendente e o 'X' da Caixa sob fundo de carteira de trabalho"
+    },
+    {
+      "category": "Produtividade & Notas",
+      "package": "com.google.android.keep",
+      "app_name": "Google Keep",
+      "current_drawable": "ic_notes",
+      "new_drawable": "ic_keep",
+      "visual_concept": "Lâmpada de filamento amarela/coral sobreposta em post-it adesivo"
+    },
+    {
+      "category": "Produtividade & Notas",
+      "package": "com.google.android.apps.tasks",
+      "app_name": "Google Tasks",
+      "current_drawable": "ic_notes",
+      "new_drawable": "ic_tasks",
+      "visual_concept": "Círculo com checkmark de tarefa concluída em traço diagonal afiado"
+    },
+    {
+      "category": "Produtividade & Notas",
+      "package": "com.microsoft.office.onenote",
+      "app_name": "Microsoft OneNote",
+      "current_drawable": "ic_notes",
+      "new_drawable": "ic_onenote",
+      "visual_concept": "Caderno de anotações com lombada encadernada e letra 'N' proeminente"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "com.microsoft.office.outlook",
+      "app_name": "Microsoft Outlook",
+      "current_drawable": "ic_mail",
+      "new_drawable": "ic_outlook",
+      "visual_concept": "Envelope postal com grande disco 'O' sobreposto à aba de abertura"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "ch.protonmail.android",
+      "app_name": "Proton Mail",
+      "current_drawable": "ic_mail",
+      "new_drawable": "ic_proton_mail",
+      "visual_concept": "Envelope de correspondência com lacre de segurança em formato de escudo Proton"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "com.microsoft.skydrive",
+      "app_name": "Microsoft OneDrive",
+      "current_drawable": "ic_drive",
+      "new_drawable": "ic_onedrive",
+      "visual_concept": "Duas nuvens sobrepostas em perspectiva suave indicando sincronização contínua"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "me.proton.android.drive",
+      "app_name": "Proton Drive",
+      "current_drawable": "ic_drive",
+      "new_drawable": "ic_proton_drive",
+      "visual_concept": "Nuvem geométrica angular com fenda de cofre ou cadeado criptografado"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "com.microsoft.bing",
+      "app_name": "Microsoft Bing / Copilot",
+      "current_drawable": "ic_search",
+      "new_drawable": "ic_bing",
+      "visual_concept": "Letra 'b' poligonal estilizada ou faísca estelar cintilante do Copilot"
+    },
+    {
+      "category": "E-mail, Nuvem & Busca",
+      "package": "com.google.android.apps.adm",
+      "app_name": "Encontrar Meu Dispositivo",
+      "current_drawable": "ic_search",
+      "new_drawable": "ic_find_device",
+      "visual_concept": "Mira de radar de busca circular com pino de localização e silhueta de celular"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.riocardmais.autoatendimento",
+      "app_name": "Riocard Mais",
+      "current_drawable": "ic_transit",
+      "new_drawable": "ic_riocard",
+      "visual_concept": "Cartão magnético de transporte com as 3 ondas sem contato (contactless) e 'R+'"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.skyradar.flight.tracker",
+      "app_name": "SkyRadar / Flightradar24",
+      "current_drawable": "ic_plane",
+      "new_drawable": "ic_flightradar",
+      "visual_concept": "Radar aeronáutico de varredura com avião comercial em rota de voo"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "eu.depau.etchdroid",
+      "app_name": "EtchDroid ISO Flasher",
+      "current_drawable": "ic_usb",
+      "new_drawable": "ic_etchdroid",
+      "visual_concept": "Pendrive USB metálico com faísca de gravação rápida ou disco óptico gravando"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "cool.nfc",
+      "app_name": "NFC Tools",
+      "current_drawable": "ic_nfc",
+      "new_drawable": "ic_nfc_tools",
+      "visual_concept": "Cartão inteligente emitindo ondas de radiofrequência com chave inglesa de ajuste"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.world.youcinemobile",
+      "app_name": "YouCine",
+      "current_drawable": "ic_tv",
+      "new_drawable": "ic_youcine",
+      "visual_concept": "Claquete de cinema cinematográfica aberta com a letra 'Y' estampada"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.edjing.edjingdjturntable",
+      "app_name": "edjing Mix DJ",
+      "current_drawable": "ic_music",
+      "new_drawable": "ic_edjing",
+      "visual_concept": "Prato de toca-discos de vinil com braço de agulha e controles de mixer crossfader"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.avid.cue",
+      "app_name": "Avid Pro Tools Cue",
+      "current_drawable": "ic_music",
+      "new_drawable": "ic_avid_cue",
+      "visual_concept": "Fones de estúdio profissionais sobrepostos por onda sonora equalizadora Avid"
+    },
+    {
+      "category": "Especializados & Mídia",
+      "package": "com.fitbit.FitbitMobile",
+      "app_name": "Fitbit",
+      "current_drawable": "ic_fitness",
+      "new_drawable": "ic_fitbit",
+      "visual_concept": "Padrão de pontos em matriz circular/losango do logo Fitbit com pulso cardíaco"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.google.android.apps.googlevoice",
+      "app_name": "Google Voice",
+      "current_drawable": "none",
+      "new_drawable": "ic_google_voice",
+      "visual_concept": "Balão de fala em contorno linear com fone coral e ondas de voz"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "app.monitorworld",
+      "app_name": "MonitorWorld",
+      "current_drawable": "none",
+      "new_drawable": "ic_monitorworld",
+      "visual_concept": "Globo wireframe com linha de pulso telemétrico em coral"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "co.median.android.wzbenm",
+      "app_name": "Polymtrade",
+      "current_drawable": "none",
+      "new_drawable": "ic_polymtrade",
+      "visual_concept": "Hexágono geométrico com gráfico de tendência ascendente em coral"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.ankama.dofustouch",
+      "app_name": "DOFUS Touch",
+      "current_drawable": "none",
+      "new_drawable": "ic_dofus_touch",
+      "visual_concept": "Ovo de dragão Dofus em contorno linear com marcas geométricas em coral"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.google.ai.edge.gallery",
+      "app_name": "Edge Gallery",
+      "current_drawable": "none",
+      "new_drawable": "ic_edge_gallery",
+      "visual_concept": "Moldura de galeria modular com centelha de IA de 4 pontas em coral"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.jndapp.nothing.widgets.pack",
+      "app_name": "Everything Widgets",
+      "current_drawable": "none",
+      "new_drawable": "ic_everything_widgets",
+      "visual_concept": "Grade bento de widgets com matriz de pontos estilo Nothing e destaque coral"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.kmzapps.worldmonitor",
+      "app_name": "GlobeAlert",
+      "current_drawable": "none",
+      "new_drawable": "ic_globealert",
+      "visual_concept": "Globo terrestre com triângulo de alerta de emergência em coral no topo direito"
+    },
+    {
+      "category": "Atualização v2.1.0",
+      "package": "com.zenith.alicestudio",
+      "app_name": "Alice Studio",
+      "current_drawable": "none",
+      "new_drawable": "ic_alice_studio",
+      "visual_concept": "Monograma geométrico 'A' em órbita pontilhada com estrela Zenith em coral"
+    }
+  ]
+}

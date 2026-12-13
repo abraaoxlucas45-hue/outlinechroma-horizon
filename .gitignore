@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.jks
+*.keystore
+*.idsig
+*.env
+build/
