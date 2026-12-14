@@ -2,13 +2,13 @@
 
 ![OutlineChroma Horizon Cover](assets/cover-16x9.png)
 
-**OutlineChroma Horizon** is a clean, high-contrast **AMOLED linear icon pack** for Android featuring **210 handcrafted vector SVG icons** (`#6E7075` linear outlines + `#E05555` coral/crimson chroma accents), an exclusive AMOLED wallpaper, and a zero-Gradle Python APK build pipeline.
+**OutlineChroma Horizon** is a clean, high-contrast **AMOLED linear icon pack** for Android featuring **219 handcrafted vector SVG icons** (`#6E7075` linear outlines + `#E05555` coral/crimson chroma accents), an exclusive AMOLED wallpaper, and a zero-Gradle Python APK build pipeline.
 
 ---
 
 ## ✨ Features
 
-- **210 Custom Vector Icons (`icons/svg/`):** Crisp geometric outlines with vibrant coral accents engineered for pure black AMOLED screens.
+- **219 Custom Vector Icons (`icons/svg/`):** Crisp geometric outlines with vibrant coral accents engineered for pure black AMOLED screens.
 - **Universal Launcher Support:** Compatible with **Niagara Launcher**, **Nova Launcher**, **Lawnchair**, **Smart Launcher**, **Hyperion**, and any standard `appfilter.xml` Android launcher.
 - **Included AMOLED Wallpaper:** `wallpapers/amoled_chroma_highway_1080x2400.png`.
 - **Reproducible Python Build Pipeline:** Compiles SVGs → PNGs → `aapt2` → `zipalign` → `apksigner` (`src/build_chroma_pack.py`) with zero Gradle bloat and environment-based signing.
@@ -17,7 +17,7 @@
 
 ## 📥 Download & Install (Android)
 
-1. Download the latest APK from **[GitHub Releases](https://github.com/abraaoxlucas45-hue/outlinechroma-horizon/releases/latest)** (or directly from [`releases/OutlineChroma_Horizon_v2.1.0.apk`](releases/OutlineChroma_Horizon_v2.1.0.apk), checksum in [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt)).
+1. Download the latest APK from **[GitHub Releases](https://github.com/abraaoxlucas45-hue/outlinechroma-horizon/releases/latest)** (or directly from [`releases/OutlineChroma_Horizon_v2.2.0.apk`](releases/OutlineChroma_Horizon_v2.2.0.apk), checksum in [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt)).
 2. Install the APK on your Android device (allow unknown sources if prompted).
 3. Open your launcher settings (e.g. *Niagara Settings → Look → Icon Pack*) and select **OutlineChroma Horizon**.
 

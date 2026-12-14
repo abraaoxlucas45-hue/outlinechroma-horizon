@@ -871,6 +871,16 @@ DEDICATED_PACKAGE_MAP = {
     'com.jndapp.nothing.widgets.pack': 'ic_everything_widgets',
     'com.kmzapps.worldmonitor': 'ic_globealert',
     'com.zenith.alicestudio': 'ic_alice_studio',
+    # v2.2.0 — New dedicated icons
+    'com.zenith.ana': 'ic_zenith_nora',
+    'com.facebook.aura': 'ic_meta_muse',
+    'com.github.android': 'ic_github',
+    'tv.twitch.android.app': 'ic_twitch',
+    'com.stripe.link.android': 'ic_stripe_link',
+    'com.tinder': 'ic_tinder',
+    'net.blackenvelope.writeinrunic': 'ic_write_in_runic',
+    'com.photomanager.imagephotogallery': 'ic_photo_manager',
+    'br.gov.caixa.superapp': 'ic_caixa_superapp',
 }
 
 # Atividades adicionais garantidas no build (mesmo com ADB offline)
@@ -883,6 +893,20 @@ EXTRA_LAUNCHER_ACTIVITIES = [
     'com.jndapp.nothing.widgets.pack/.MainActivity',
     'com.kmzapps.worldmonitor/.MainActivity',
     'com.zenith.alicestudio/.MainActivity',
+    # v2.2.0 — New apps & updated launcher activities
+    'com.zenith.ana/com.zenith.ana.MainActivity',
+    'com.facebook.aura/com.facebook.aura.main.AuraMainActivity',
+    'com.github.android/com.github.android.main.MainActivity',
+    'tv.twitch.android.app/tv.twitch.android.app.core.LandingActivity',
+    'com.stripe.link.android/com.stripe.link.app.MainActivity',
+    'com.tinder/com.tinder.launch.internal.activities.LoginActivity',
+    'net.blackenvelope.writeinrunic/net.blackenvelope.write.MainActivity',
+    'com.photomanager.imagephotogallery/com.photomanager.imagephotogallery.Activity_Photo_Gallery.Splash_Activity_Pho',
+    'br.gov.caixa.superapp/br.nEJgV3.gidb38.vtflR8.lUqup9',
+    'br.com.gabba.Caixa/br.bixZo4.sANx07.ogvrc7.ui.wShPG1.uIWcC3',
+    'com.mercadolibre/com.mercadolibre.SplashActivityAliasDefault',
+    'com.shopee.br/com.shopee.app.biz.home.ui.home.HomeActivity',
+    'cool.nfc/com.nfccool.AppIconStandard',
 ]
 
 def classify_app(pkg: str, cls: str) -> str:
@@ -1186,8 +1210,8 @@ def main():
     manifest_content = '''<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.horizon.outlinechroma"
-    android:versionCode="3"
-    android:versionName="2.1.0">
+    android:versionCode="4"
+    android:versionName="2.2.0">
 
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="34" />
 

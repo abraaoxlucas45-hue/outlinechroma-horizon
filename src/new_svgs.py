@@ -879,4 +879,62 @@ NEW_SVGS = {
   <polygon points="96,86 106,104 124,112 106,120 96,138 86,120 68,112 86,104" fill="{ACCENT}"/>
   <circle cx="96" cy="44" r="8" fill="{ACCENT}"/>
 </svg>''',
+
+    # v2.2.0 — Novos ícones (Enxame 14/12/2026)
+    "ic_github": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M76 154 A62 62 0 1 1 116 154 V120 C132 114 138 100 136 82 C135 73 132 64 126 59 C119 61 113 65 109 69 C101 67 91 67 83 69 C79 65 73 61 66 59 C60 64 57 73 56 82 C54 100 60 114 76 120 Z" fill="none" stroke="{STROKE}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 135 C65 136 61 129 54 126" fill="none" stroke="{STROKE}" stroke-width="8" stroke-linecap="round"/>
+  <rect x="77" y="88" width="10" height="16" rx="5" fill="{ACCENT}"/>
+  <rect x="105" y="88" width="10" height="16" rx="5" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_twitch": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M52 36 H152 V104 L122 134 H94 L70 156 V134 H40 V54 Z" fill="none" stroke="{STROKE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="84" y="62" width="12" height="36" rx="6" fill="{ACCENT}"/>
+  <rect x="116" y="62" width="12" height="36" rx="6" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_meta_muse": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M43 72 A58 58 0 0 1 101 38" fill="none" stroke="{STROKE}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M149 120 A58 58 0 0 1 91 154" fill="none" stroke="{STROKE}" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="96" cy="96" rx="58" ry="33" transform="rotate(-30 96 96)" fill="none" stroke="{STROKE}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M96 70 C99 87 105 93 122 96 C105 99 99 105 96 122 C93 105 87 99 70 96 C87 93 93 87 96 70 Z" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_zenith_nora": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M126 59 A54 54 0 1 1 66 59" fill="none" stroke="{STROKE}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M74 128 V82 L118 128 V82" fill="none" stroke="{STROKE}" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96 30 C99 42 102 45 114 48 C102 51 99 54 96 66 C93 54 90 51 78 48 C90 45 93 42 96 30 Z" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_stripe_link": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect x="34" y="48" width="124" height="96" rx="48" fill="none" stroke="{STROKE}" stroke-width="10"/>
+  <line x1="65" y1="96" x2="123" y2="96" stroke="{ACCENT}" stroke-width="11" stroke-linecap="round"/>
+  <path d="M101 72 L127 96 L101 120" fill="none" stroke="{ACCENT}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+
+    "ic_tinder": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M96 36 C132 56 148 84 146 114 C144 138 124 156 96 156 C66 156 46 136 46 110 C46 92 54 78 63 69 C62 82 67 90 76 90 C86 76 95 58 96 36 Z" fill="none" stroke="{STROKE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 80 C115 93 121 108 119 122 C117 133 108 140 95 140 C82 140 73 131 73 119 C73 110 77 103 83 98 C83 105 86 110 91 110 C96 102 99 92 99 80 Z" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_write_in_runic": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M58 155 L134 75 L96 35 L58 75 L134 155" fill="none" stroke="{STROKE}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="96,55 113,75 96,95 79,75" fill="{ACCENT}" stroke="{ACCENT}" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="40" cy="96" r="5" fill="{STROKE}"/>
+  <circle cx="152" cy="96" r="5" fill="{STROKE}"/>
+</svg>''',
+
+    "ic_photo_manager": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <path d="M52 56 V52 A14 14 0 0 1 66 38 H142 A14 14 0 0 1 156 52 V122 A14 14 0 0 1 142 136 H138" fill="none" stroke="{STROKE}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36 138 L70 100 L92 124 L108 108 L136 138" fill="none" stroke="{STROKE}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="56" width="104" height="98" rx="16" fill="none" stroke="{STROKE}" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="108" cy="82" r="13" fill="{ACCENT}"/>
+</svg>''',
+
+    "ic_caixa_superapp": f'''<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <polygon points="52,40 86,40 140,152 106,152" fill="none" stroke="{STROKE}" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="120,38 156,38 123.4,83 109,53.2" fill="{ACCENT}" stroke="{ACCENT}" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="72,154 36,154 68.6,109 83,138.8" fill="{ACCENT}" stroke="{ACCENT}" stroke-width="6" stroke-linejoin="round"/>
+</svg>''',
 }
