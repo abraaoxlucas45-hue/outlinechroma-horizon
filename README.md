@@ -37,16 +37,18 @@ python3 src/build_chroma_pack.py
 
 ---
 
-## ☕ Supporter Edition & Donations
+## ☕ Supporter Editions & Donations
 
 OutlineChroma Horizon (**Coral Edition**) is **100% free and open-source**.
 
-### 🔵 OutlineChroma Royal — Exclusive Supporter Edition (`#3B82F6`)
-Want the sleek **Royal Blue (`#3B82F6`)** edition with all 219 AMOLED icons (separate package ID so you can keep both installed side-by-side)? Grab the ready-to-install APK on my **Ko-fi Shop** to directly support new icon updates:
+Want exclusive color editions with all **219 icons** (each with a separate package ID so you can keep them installed side-by-side)? Grab the ready-to-install APKs on my **Ko-fi Shop** to directly support future icon updates:
 
-![OutlineChroma Royal Blue Preview](assets/preview-royal.png)
+| 🔵 OutlineChroma Royal (`#3B82F6`) | 🖤 OutlineChroma Noir (`#111215`) |
+|---|---|
+| ![OutlineChroma Royal Blue Preview](assets/preview-royal.png) | ![OutlineChroma Noir Preview](assets/preview-noir.png) |
+| High-contrast Royal Blue for AMOLED dark setups | Ultra-minimalist Pure Black for light/pastel setups |
 
-👉 **[Get OutlineChroma Royal on Ko-fi Shop](https://ko-fi.com/abraaolucas/shop)**
+👉 **[Get Royal & Noir Editions on Ko-fi Shop](https://ko-fi.com/abraaolucas/shop)**
 
 Or buy me a coffee to support ongoing open-source updates:
 
